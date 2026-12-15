@@ -2360,7 +2360,7 @@ __metadata:
     eslint: "npm:^10.16.0"
     prettier: "npm:^3.10.2"
     prettier-plugin-svelte: "npm:^4.2.0"
-    svelte: "npm:^5.59.2"
+    svelte: "npm:^5.60.2"
     svelte-check: "npm:^4.7.9"
     typescript: "npm:^6.0.2"
     typescript-eslint: "npm:^8.74.0"
@@ -2407,9 +2407,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte@npm:^5.59.2":
-  version: 5.59.2
-  resolution: "svelte@npm:5.59.2"
+"svelte@npm:^5.60.2":
+  version: 5.60.2
+  resolution: "svelte@npm:5.60.2"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
@@ -2426,7 +2426,7 @@ __metadata:
     locate-character: "npm:^3.0.0"
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
-  checksum: 10/de2bbf393535b9e2d052e262f242e2f8e8c7c682943777e504bb8b53e30cb7c3b4f5b66304a4140a14069298bc22953c6dbe4a7812ab892266a262bbaad0a9cb
+  checksum: 10/41d58adb96c13b6c33adb30ad933de74e18e4a23eef143659442924f50d24effabe837cda1696c2a1c89a98e762de1dcd64704f69d6a1808a20c65c25bb7bd8e
   languageName: node
   linkType: hard
 
