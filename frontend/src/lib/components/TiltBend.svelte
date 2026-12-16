@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { engine } from '$lib/engine/engine';
+	import { engine } from '#lib/engine/engine.ts';
 
 	// Tilt-to-bend: device roll (gamma, ±90°) maps to ±2 semitones at ±30°.
 	// iOS requires an explicit permission request from a user gesture.

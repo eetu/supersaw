@@ -2,9 +2,9 @@
 	import { untrack } from 'svelte';
 	import { SvelteSet } from 'svelte/reactivity';
 
-	import { engine } from '$lib/engine/engine';
-	import { clampOctave, KEY_CODES, type Note, noteAt, noteForKey } from '$lib/engine/notes';
-	import { params } from '$lib/params.svelte';
+	import { engine } from '#lib/engine/engine.ts';
+	import { clampOctave, KEY_CODES, type Note, noteAt, noteForKey } from '#lib/engine/notes.ts';
+	import { params } from '#lib/params.svelte.ts';
 
 	// octave is bindable so the panel header (page-level) can host the < > buttons
 	let { octave = $bindable(5) }: { octave?: number } = $props();

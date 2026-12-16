@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { engine } from '$lib/engine/engine';
+	import { engine } from '#lib/engine/engine.ts';
 
 	// ± bend range in semitones (the classic wheel default)
 	const RANGE = 2;

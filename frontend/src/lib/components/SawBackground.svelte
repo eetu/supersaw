@@ -22,7 +22,7 @@
 	} from '@anarkisti/igyb/core';
 	import { tick } from 'svelte';
 
-	import { params } from '$lib/params.svelte';
+	import { params } from '#lib/params.svelte.ts';
 
 	type Props = { opacity?: number };
 	// A true whisper: the container is already mostly transparent, on top of the tiny

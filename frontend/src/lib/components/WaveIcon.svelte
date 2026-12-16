@@ -2,7 +2,7 @@
 	// Waveform glyphs in the Lucide stroke language (24 box, stroke 2, round
 	// caps, currentColor) — one cycle each; supersaw fans three ramps, organ
 	// is a rank of pipes.
-	import type { Waveform } from '$lib/engine/voice';
+	import type { Waveform } from '#lib/engine/voice.ts';
 
 	let { wave, size = 18 }: { wave: Waveform; size?: number } = $props();
 

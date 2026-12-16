@@ -1,16 +1,16 @@
 <script lang="ts">
-	import '$lib/styles/halo.css';
+	import '#lib/styles/halo.css';
 
 	import Dices from '@lucide/svelte/icons/dices';
 
+	import SawBackground from '#lib/components/SawBackground.svelte';
+	import Wordmark from '#lib/components/Wordmark.svelte';
+	import { engine } from '#lib/engine/engine.ts';
+	import { params } from '#lib/params.svelte.ts';
+	import { applyShareHash } from '#lib/share.ts';
+	import { randomize } from '#lib/ui.svelte.ts';
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
-	import SawBackground from '$lib/components/SawBackground.svelte';
-	import Wordmark from '$lib/components/Wordmark.svelte';
-	import { engine } from '$lib/engine/engine';
-	import { params } from '$lib/params.svelte';
-	import { applyShareHash } from '$lib/share';
-	import { randomize } from '$lib/ui.svelte';
 
 	let { children } = $props();
 
