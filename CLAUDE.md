@@ -26,6 +26,12 @@ instantiation), `halo-design` + the local `supersaw-design` skill, `ts-style`/
   based; UI playhead is cosmetic (setTimeout), audio timing is AudioContext
   clock.
 
+## Deployment
+
+CI builds `ghcr.io/eetu/supersaw` for arm64 on push to main. The Pi runs it via
+the `../raspi` repo as a quadlet behind Traefik and oauth2-proxy; `/status` is
+served without auth for gatus.
+
 ## Theme sourcing
 
 `frontend/src/lib/styles/halo.css` is the canonical halo-design
