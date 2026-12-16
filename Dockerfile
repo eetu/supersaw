@@ -10,7 +10,7 @@ COPY frontend/.yarn/releases ./.yarn/releases
 # (node 25+ dropped the bundled corepack; vendoring sidesteps that entirely).
 RUN node .yarn/releases/yarn-*.cjs install --immutable --network-timeout 1000000
 COPY frontend/ .
-# adapter-static is configured to emit to ./dist (see svelte.config.js).
+# adapter-static is configured to emit to ./dist (see vite.config.ts).
 RUN node .yarn/releases/yarn-*.cjs build
 
 # --- Stage 2: Runtime (nginx serving the static bundle) ---

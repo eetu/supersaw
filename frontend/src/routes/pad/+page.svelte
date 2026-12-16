@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { SvelteMap } from 'svelte/reactivity';
 
-	import FlipSwitch from '$lib/components/FlipSwitch.svelte';
-	import Panel from '$lib/components/Panel.svelte';
-	import { engine } from '$lib/engine/engine';
-	import { frequency, type Note } from '$lib/engine/notes';
-	import { params } from '$lib/params.svelte';
+	import FlipSwitch from '#lib/components/FlipSwitch.svelte';
+	import Panel from '#lib/components/Panel.svelte';
+	import { engine } from '#lib/engine/engine.ts';
+	import { frequency, type Note } from '#lib/engine/notes.ts';
+	import { params } from '#lib/params.svelte.ts';
 
 	// Theremin surface: x = pitch over two octaves (quantized to the pentatonic
 	// or continuous), y = filter cutoff. Multitouch: one continuous voice per

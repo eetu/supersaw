@@ -2,9 +2,9 @@
 	import ChevronDown from '@lucide/svelte/icons/chevron-down';
 	import ChevronUp from '@lucide/svelte/icons/chevron-up';
 
-	import Panel from '$lib/components/Panel.svelte';
-	import { clearGrid, ROWS, seq, STEPS, togglePlay } from '$lib/sequencer.svelte';
-	import { shareUrl } from '$lib/share';
+	import Panel from '#lib/components/Panel.svelte';
+	import { clearGrid, ROWS, seq, STEPS, togglePlay } from '#lib/sequencer.svelte.ts';
+	import { shareUrl } from '#lib/share.ts';
 
 	let copied = $state(false);
 

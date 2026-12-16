@@ -2,20 +2,20 @@
 	import ChevronLeft from '@lucide/svelte/icons/chevron-left';
 	import ChevronRight from '@lucide/svelte/icons/chevron-right';
 
-	import Analyser from '$lib/components/Analyser.svelte';
-	import FlipSwitch from '$lib/components/FlipSwitch.svelte';
-	import Keyboard from '$lib/components/Keyboard.svelte';
-	import Panel from '$lib/components/Panel.svelte';
-	import PitchWheel from '$lib/components/PitchWheel.svelte';
-	import RangeSlider from '$lib/components/RangeSlider.svelte';
-	import ShadesIcon from '$lib/components/ShadesIcon.svelte';
-	import TiltBend from '$lib/components/TiltBend.svelte';
-	import VuMeter from '$lib/components/VuMeter.svelte';
-	import WaveSelect from '$lib/components/WaveSelect.svelte';
-	import { engine, type LfoTarget } from '$lib/engine/engine';
-	import { clampOctave } from '$lib/engine/notes';
-	import { params } from '$lib/params.svelte';
-	import { t2, ui } from '$lib/ui.svelte';
+	import Analyser from '#lib/components/Analyser.svelte';
+	import FlipSwitch from '#lib/components/FlipSwitch.svelte';
+	import Keyboard from '#lib/components/Keyboard.svelte';
+	import Panel from '#lib/components/Panel.svelte';
+	import PitchWheel from '#lib/components/PitchWheel.svelte';
+	import RangeSlider from '#lib/components/RangeSlider.svelte';
+	import ShadesIcon from '#lib/components/ShadesIcon.svelte';
+	import TiltBend from '#lib/components/TiltBend.svelte';
+	import VuMeter from '#lib/components/VuMeter.svelte';
+	import WaveSelect from '#lib/components/WaveSelect.svelte';
+	import { engine, type LfoTarget } from '#lib/engine/engine.ts';
+	import { clampOctave } from '#lib/engine/notes.ts';
+	import { params } from '#lib/params.svelte.ts';
+	import { t2, ui } from '#lib/ui.svelte.ts';
 
 	// one controls card, tabbed — keeps the keyboard on screen
 	let tab: 'osc' | 'filter' = $state('osc');

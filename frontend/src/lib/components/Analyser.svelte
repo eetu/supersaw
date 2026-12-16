@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { engine } from '$lib/engine/engine';
+	import { engine } from '#lib/engine/engine.ts';
 
 	let canvas: HTMLCanvasElement | undefined = $state();
 

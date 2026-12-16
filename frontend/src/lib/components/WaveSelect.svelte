@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Waveform } from '$lib/engine/voice';
+	import type { Waveform } from '#lib/engine/voice.ts';
 
 	import WaveIcon from './WaveIcon.svelte';
 
